@@ -39,6 +39,10 @@ features:
 
 ## Highlights
 
+1. T. Fujioka, G. Tanaka<br>
+    **FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching**<br>
+    Available at: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont)
+
 1. fjktkm<br>
     **TorchFont: Machine Learning Library for Vector Fonts**<br>
     In Development<br>
@@ -59,12 +63,6 @@ features:
     *61st Koudaisai (Nagoya Institute of Technology Festival)*, November 18, 2023<br>
     Role: Editor<br>
     Available at: [Official Site](https://nitmic.club.nitech.ac.jp/post/archives-2023/), [BOOTH](https://nitmic.booth.pm/items/5259998)
-
-1. NITMic (Nagoya Institute of Technology Computer Club)<br>
-    **名古屋工業大学コンピュータ倶楽部誌 NITMic Archives 2022 (First Issue)**<br>
-    *60th Koudaisai (Nagoya Institute of Technology Festival)*, November 19, 2022<br>
-    Role: Editor<br>
-    Available at: [Official Site](https://nitmic.club.nitech.ac.jp/post/archives-2022/), [BOOTH](https://nitmic.booth.pm/items/4322058)
 
 ## My Vision
 

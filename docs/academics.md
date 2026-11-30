@@ -26,31 +26,40 @@ title: 学術
 
 1. T. Fujioka, Y. Ito, D. Inoue, T. Matsumori, H. Yoshida, G. Tanaka<br>
    **Learning-Based Quadcopter Control via Echo State Networks**<br>
-   *SICE FESTIVAL 2026*, accepted
+   *2026 SICE Festival with Annual Conference (SICE FES)*, pp. 422–427, 2026年9月14–17日<br>
+   参照先: [DOI](https://doi.org/10.23919/SICEFES71276.2026.11739247)
+
+### プレプリント
+
+1. T. Fujioka, G. Tanaka<br>
+   **FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching**<br>
+   参照先: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont)
 
 ### 国際会議発表
 
 1. T. Fujioka, G. Tanaka<br>
    **Transformer-Based Vector Font Classification Using Different Font Formats: TrueType versus PostScript**<br>
-   *International Joint Conference on Neural Networks (IJCNN)*, Poster, July 5, 2025
+   *2025 International Joint Conference on Neural Networks (IJCNN)*, Poster, July 5, 2025<br>
+   参照先: [arXiv](https://arxiv.org/abs/2502.00250)
 
 ### 国内会議・研究会発表
 
 1. 藤岡 拓夢, 田中 剛平<br>
    **ベジェ曲線の積分に基づく損失関数を用いたベクターフォントの再構成**<br>
-   *第29回 画像の認識・理解シンポジウム (MIRU2026)*, ポスター発表, 発表番号 IS3-084, 2026年8月6日
+   *第29回 画像の認識・理解シンポジウム (MIRU2026)*, インタラクティブ発表, IS3-084, 2026年8月6日
 
 1. 藤岡 拓夢, 田中 剛平<br>
    **パッチ埋め込みを用いた Transformer VAE によるベクターフォントの潜在空間補間**<br>
-   *電子情報通信学会 総合大会*, 口頭発表, 2026年3月12日
+   *2026年電子情報通信学会 総合大会*, 口頭発表, 2026年3月12日
 
 1. 藤岡 拓夢, 田中 剛平<br>
    **パッチ埋め込みを用いた Transformer によるベクターフォントの再構成**<br>
-   *第28回情報論的学習理論ワークショップ*, ポスター発表, 2025年11月13日
+   *第28回情報論的学習理論ワークショップ (IBIS2025)*, ポスター発表, 2025年11月13日
 
 1. 藤岡 拓夢, 田中 剛平<br>
-   **パッチ埋め込みを用いたTransformerによるベクターフォントの分類**<br>
-   *第39回人工知能学会総合大会*, ポスター発表, 課題番号 3Win5-25, 2025年5月29日
+   **パッチ埋め込みを用いた Transformer によるベクターフォントの分類**<br>
+   *2025年度 人工知能学会全国大会（第39回）*, ポスター発表, 講演番号 3Win5-25, 2025年5月29日<br>
+   参照先: [DOI](https://doi.org/10.11517/pjsai.JSAI2025.0_3Win525)
 
 1. T. Fujioka, G. Tanaka<br>
    **Vector Font Generation with Transformer**<br>

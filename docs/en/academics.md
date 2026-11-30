@@ -26,31 +26,40 @@ title: Academics
 
 1. T. Fujioka, Y. Ito, D. Inoue, T. Matsumori, H. Yoshida, G. Tanaka<br>
    **Learning-Based Quadcopter Control via Echo State Networks**<br>
-   *SICE FESTIVAL 2026*, accepted
+   *2026 SICE Festival with Annual Conference (SICE FES)*, pp. 422–427, September 14–17, 2026<br>
+   Available at: [DOI](https://doi.org/10.23919/SICEFES71276.2026.11739247)
+
+### Preprints
+
+1. T. Fujioka, G. Tanaka<br>
+   **FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching**<br>
+   Available at: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont)
 
 ### International Conferences
 
 1. T. Fujioka, G. Tanaka<br>
    **Transformer-Based Vector Font Classification Using Different Font Formats: TrueType versus PostScript**<br>
-   *International Joint Conference on Neural Networks (IJCNN)*, Poster, July 5, 2025
+   *2025 International Joint Conference on Neural Networks (IJCNN)*, Poster, July 5, 2025<br>
+   Available at: [arXiv](https://arxiv.org/abs/2502.00250)
 
 ### National Conferences and Meetings
 
 1. T. Fujioka, G. Tanaka<br>
    **ベジェ曲線の積分に基づく損失関数を用いたベクターフォントの再構成 (in Japanese)**<br>
-   *The 29th Meeting on Image Recognition and Understanding (MIRU2026)*, Poster, Session IS3-084, August 6, 2026
+   *The 29th Meeting on Image Recognition and Understanding (MIRU2026)*, Interactive Presentation, IS3-084, August 6, 2026
 
 1. T. Fujioka, G. Tanaka<br>
    **Latent Space Interpolation of Vector Fonts with a Transformer VAE Using Patch Embedding (in Japanese)**<br>
-   *The Institute of Electronics, Information and Communication Engineers (IEICE) General Conference*, Oral Presentation, March 12, 2026
+   *The Institute of Electronics, Information and Communication Engineers General Conference*, Oral Presentation, March 12, 2026
 
 1. T. Fujioka, G. Tanaka<br>
    **パッチ埋め込みを用いた Transformer によるベクターフォントの再構成 (in Japanese)**<br>
-   *The 28th Information-Based Induction Sciences Workshop (IBIS)*, Poster, November 13, 2025
+   *The 28th Information-Based Induction Sciences Workshop (IBIS2025)*, Poster, November 13, 2025
 
 1. T. Fujioka, G. Tanaka<br>
    **Transformer-Based Vector Font Classification with Patch Embedding (in Japanese)**<br>
-   *The 39th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)*, Poster, Session 3Win5-25, May 29, 2025
+   *The 39th Annual Conference of the Japanese Society for Artificial Intelligence, 2025*, Poster, Paper ID 3Win5-25, May 29, 2025<br>
+   Available at: [DOI](https://doi.org/10.11517/pjsai.JSAI2025.0_3Win525)
 
 1. T. Fujioka, G. Tanaka<br>
    **Vector Font Generation with Transformer**<br>

@@ -39,6 +39,10 @@ features:
 
 ## ハイライト
 
+1. T. Fujioka, G. Tanaka<br>
+    **FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching**<br>
+    参照先: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont)
+
 1. fjktkm<br>
     **ベクターフォントの機械学習ライブラリ TorchFont**<br>
     開発中<br>
@@ -59,12 +63,6 @@ features:
     *第 61 回名古屋工業大学工大祭*, 2023 年 11 月 18 日<br>
     担当: 編集<br>
     参照先: [公式サイト](https://nitmic.club.nitech.ac.jp/post/archives-2023/), [BOOTH](https://nitmic.booth.pm/items/5259998)
-
-1. 名古屋工業大学コンピュータ倶楽部 NITMic<br>
-    **名古屋工業大学コンピュータ倶楽部誌 NITMic Archives 2022（創刊号）**<br>
-    *第 60 回名古屋工業大学工大祭*, 2022 年 11 月 19 日<br>
-    担当: 編集<br>
-    参照先: [公式サイト](https://nitmic.club.nitech.ac.jp/post/archives-2022/), [BOOTH](https://nitmic.booth.pm/items/4322058)
 
 ## ビジョン
 
