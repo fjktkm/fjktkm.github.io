@@ -68,6 +68,11 @@ title: 技術趣味
 ## ブログ
 
 1. fjktkm<br>
+    **USB ハブ内蔵モニターにおける MAC アドレスパススルーのトラブル**<br>
+    *名工大 Advent Calendar 2026*, 2 日目, 2026 年 12 月 7 日<br>
+    参照先: [note](https://note.com/fjktkm/n/n0272bf85659f), [Advent Calendar](https://adventar.org/calendars/10625)
+
+1. fjktkm<br>
     **JetKVM と ATX Extension Board で自宅 PC をリモートコントロール**<br>
     2026 年 3 月 28 日<br>
     参照先: [note](https://note.com/fjktkm/n/na9c99b50e22e)
