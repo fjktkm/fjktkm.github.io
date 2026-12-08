@@ -41,7 +41,7 @@ features:
 
 1. T. Fujioka, G. Tanaka<br>
     **FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching**<br>
-    Available at: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont)
+    Available at: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont), [Hugging Face](https://huggingface.co/collections/fjktkm/flowvecfont-6b17db796ea96ef8e28d1351)
 
 1. fjktkm<br>
     **TorchFont: Machine Learning Library for Vector Fonts**<br>
