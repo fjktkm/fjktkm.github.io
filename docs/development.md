@@ -37,9 +37,9 @@ title: 開発
     参照先: [Web](https://nitech-status.fjktkm.com/), [GitHub](https://github.com/fjktkm/nitech-status)
 
 1. fjktkm<br>
-    **PDF プレビュー用 Discord Bot pdf2image**<br>
+    **PDF を画像でプレビューできる Discord Bot PDF Preview**<br>
     2023 年 8 月 12 日<br>
-    参照先: [note](https://note.com/fjktkm/n/nfe9db62c7ec8), [GitHub](https://github.com/fjktkm/pdf2image)
+    参照先: [note](https://note.com/fjktkm/n/nfe9db62c7ec8), [GitHub](https://github.com/fjktkm/discord-pdf-preview)
 
 1. 名古屋工業大学コンピュータ倶楽部 NITMic<br>
     **公式サイト**<br>

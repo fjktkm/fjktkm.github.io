@@ -37,9 +37,9 @@ title: Development
     Available at: [Web](https://nitech-status.fjktkm.com/), [GitHub](https://github.com/fjktkm/nitech-status)
 
 1. fjktkm<br>
-    **pdf2image: Discord Bot for PDF Preview**<br>
+    **PDF Preview: Discord Bot for Previewing PDFs as Images**<br>
     August 12, 2023<br>
-    Available at: [note](https://note.com/fjktkm/n/nfe9db62c7ec8), [GitHub](https://github.com/fjktkm/pdf2image)
+    Available at: [note](https://note.com/fjktkm/n/nfe9db62c7ec8), [GitHub](https://github.com/fjktkm/discord-pdf-preview)
 
 1. NITMic (Nagoya Institute of Technology Computer Club)<br>
     **Official Website**<br>

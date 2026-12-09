@@ -36,7 +36,7 @@ title: Tech Hobby
         - Headlamp
         - cloudflared
         - NITech Status
-        - Discord Bot pdf2image
+        - Discord Bot PDF Preview
             - Available at: [note](https://note.com/fjktkm/n/nfe9db62c7ec8)
     - Available at: [GitHub](https://github.com/fjktkm/manifests), [Docswell](https://www.docswell.com/s/fjktkm/5X2NQ7-2026-10-03-132730)
 - IP-KVM: JetKVM
