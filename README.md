@@ -1,4 +1,4 @@
-# fjktkm.github.io
+# fjktkm.com
 
 This is my personal website built with [VitePress](https://vitepress.dev/).
 
