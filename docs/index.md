@@ -45,7 +45,6 @@ features:
 
 1. fjktkm<br>
     **ベクターフォントの機械学習ライブラリ TorchFont**<br>
-    開発中<br>
     参照先: [Zenn](https://zenn.dev/fjktkm/articles/c674b6185076a8), [GitHub](https://github.com/torchfont/torchfont), [ドキュメント](https://torchfont.readthedocs.io/)
 
 1. fjktkm<br>
