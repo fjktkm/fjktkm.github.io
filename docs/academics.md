@@ -33,7 +33,7 @@ title: 学術
 
 1. T. Fujioka, G. Tanaka<br>
    **FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching**<br>
-   参照先: [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont), [Hugging Face](https://huggingface.co/collections/fjktkm/flowvecfont-6b17db796ea96ef8e28d1351)
+   参照先: [Web](https://flowvecfont.fjktkm.com/), [arXiv](https://arxiv.org/abs/2611.32327), [GitHub](https://github.com/fjktkm/flowvecfont), [Hugging Face](https://huggingface.co/collections/fjktkm/flowvecfont-6b17db796ea96ef8e28d1351)
 
 ### 国際会議発表
 
